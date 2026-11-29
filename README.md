@@ -2,11 +2,11 @@
 
 Prism is a projection mapping studio for shaping visuals around real surfaces.
 
-**[Download Prism 1.8.0 for Mac](https://github.com/kido321/prism-releases/releases/download/v1.8.0/Prism-1.8.0-mac-arm64.dmg)**
+**[Download Prism 1.9.0 for Mac](https://github.com/kido321/prism-releases/releases/download/v1.9.0/Prism-1.9.0-mac-arm64.dmg)**
 
 Requires an **Apple Silicon Mac** and **macOS 12 or later**. The app is signed with a Developer ID and notarized by Apple.
 
-[Release notes, ZIP download, and checksums](https://github.com/kido321/prism-releases/releases/tag/v1.8.0) · [Visit the Prism website](https://www.prismap.app)
+[Release notes, ZIP download, and checksums](https://github.com/kido321/prism-releases/releases/tag/v1.9.0) · [Visit the Prism website](https://www.prismap.app)
 
 ## Install
 
