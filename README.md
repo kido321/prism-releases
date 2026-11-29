@@ -2,11 +2,11 @@
 
 Prism is a projection mapping studio for shaping visuals around real surfaces.
 
-**[Download Prism 1.7.0 for Mac](https://github.com/kido321/prism-releases/releases/download/v1.7.0/Prism-1.7.0-mac-arm64.dmg)**
+**[Download Prism 1.8.0 for Mac](https://github.com/kido321/prism-releases/releases/download/v1.8.0/Prism-1.8.0-mac-arm64.dmg)**
 
 Requires an **Apple Silicon Mac** and **macOS 12 or later**. The app is signed with a Developer ID and notarized by Apple.
 
-[Release notes, ZIP download, and checksums](https://github.com/kido321/prism-releases/releases/tag/v1.7.0) · [Visit the Prism website](https://www.prismap.app)
+[Release notes, ZIP download, and checksums](https://github.com/kido321/prism-releases/releases/tag/v1.8.0) · [Visit the Prism website](https://www.prismap.app)
 
 ## Install
 
@@ -16,7 +16,7 @@ Requires an **Apple Silicon Mac** and **macOS 12 or later**. The app is signed w
 
 ## Trial and subscription
 
-Start a **14-day trial of the full app**, with **no card required**. The trial begins when you choose to start it in Prism.
+New subscribers can start a **14-day trial of the full app** from Account in Prism. A payment card is required. Cancel before the trial ends to avoid a charge.
 
 - **$19 USD per month** or **$190 USD per year**, plus applicable taxes.
 - Full app access on up to **two computers** per account.
