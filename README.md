@@ -2,6 +2,8 @@
 
 Prism is a projection mapping studio for shaping visuals around real surfaces.
 
+Prism is published by prismap and developed by [Northbuild](https://www.northbuild.app/). The official download site is [prismap.app](https://www.prismap.app/download). Contact the publisher at [admin@prismap.app](mailto:admin@prismap.app).
+
 **[Download Prism 1.9.0 for Mac](https://github.com/kido321/prism-releases/releases/download/v1.9.0/Prism-1.9.0-mac-arm64.dmg)**
 
 Requires an **Apple Silicon Mac** and **macOS 12 or later**. The app is signed with a Developer ID and notarized by Apple.
@@ -23,5 +25,3 @@ New subscribers can start a **14-day trial of the full app** from Account in Pri
 - Up to **seven days offline** after an online license refresh, limited by your remaining trial or paid access.
 
 Initial sign-in and activation require an internet connection. Your projects and media stay on your computer.
-
-This repository provides official Prism downloads. Learn more at [prismap.app](https://www.prismap.app).
