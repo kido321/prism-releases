@@ -11,12 +11,14 @@ Prism is published by prismap and developed by [Northbuild](https://www.northbui
 
 ## Install or update
 
-Already using Prism? Updates are manual. Use **Package with media** to save a backup of each project, then quit Prism. You can [upgrade directly from 1.9 to 1.14](https://www.prismap.app/download#update).
+Using Prism 1.14.0 or earlier? Choose **Package with media** to save a backup of each project, then quit Prism and [install 1.14.1 once](https://www.prismap.app/download#update) to enable automatic updates.
 
 - On Mac, open the DMG, drag **Prism** into **Applications** and choose **Replace** if prompted.
 - On Windows, run Setup. For the portable edition, extract the entire ZIP into a new folder and open **Prism.exe**.
 
 Open Prism, sign in with the same account if prompted and check your project before your next show.
+
+Installed copies check for new versions at launch and every six hours. Choose **Help → Check for Updates** to check at any time. When a download is ready, choose **Review** and select **Later** or **Update & Restart**. Exit Present, close outputs and finish saving before restarting. Windows portable copies show notifications and require a fresh ZIP.
 
 ## Trial and subscription
 
