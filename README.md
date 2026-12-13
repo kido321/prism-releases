@@ -1,20 +1,22 @@
-# Prism for Mac
+# Prism for Mac and Windows
 
 Prism is a projection mapping studio for shaping visuals around real surfaces.
 
 Prism is published by prismap and developed by [Northbuild](https://www.northbuild.app/). The official download site is [prismap.app](https://www.prismap.app/download). Contact the publisher at [admin@prismap.app](mailto:admin@prismap.app).
 
-**[Download Prism 1.9.0 for Mac](https://github.com/kido321/prism-releases/releases/download/v1.9.0/Prism-1.9.0-mac-arm64.dmg)**
+- [Download Prism for Mac](https://www.prismap.app/download/mac) for Apple Silicon Macs with macOS 12 or later. The app is signed with a Developer ID and notarized by Apple.
+- [Download Prism for Windows](https://www.prismap.app/download/windows) for Intel or AMD x64 PCs with Windows 10 or later. The installer and app are digitally signed.
 
-Requires an **Apple Silicon Mac** and **macOS 12 or later**. The app is signed with a Developer ID and notarized by Apple.
+[Release notes, ZIP downloads and checksums](https://github.com/kido321/prism-releases/releases/latest) · [Prism manual](https://www.prismap.app/docs)
 
-[Release notes, ZIP download, and checksums](https://github.com/kido321/prism-releases/releases/tag/v1.9.0) · [Visit the Prism website](https://www.prismap.app)
+## Install or update
 
-## Install
+Already using Prism? Updates are manual. Use **Package with media** to save a backup of each project, then quit Prism. You can [upgrade directly from 1.9 to 1.14](https://www.prismap.app/download#update).
 
-1. Download and open the DMG.
-2. Drag **Prism** into **Applications**.
-3. Open Prism from Applications and sign in with the code sent to your email.
+- On Mac, open the DMG, drag **Prism** into **Applications** and choose **Replace** if prompted.
+- On Windows, run Setup. For the portable edition, extract the entire ZIP into a new folder and open **Prism.exe**.
+
+Open Prism, sign in with the same account if prompted and check your project before your next show.
 
 ## Trial and subscription
 
